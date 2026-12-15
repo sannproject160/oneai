@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/v1/:path*", "destination": "https://bansos.gratis/v1/:path*" }
+  ]
+}
